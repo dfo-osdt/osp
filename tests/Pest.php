@@ -66,7 +66,7 @@ function connectedToOrcid(User $user, string $scope = '/read-limited /activities
 
 function assertNoRealJavascriptErrors(PendingAwaitablePage $page): void
 {
-    $errors = $page->script('window.__pestBrowser.jsErrors || []');
+    $errors = $page->page()->javaScriptErrors();
 
     $realErrors = array_filter($errors, fn (array $error): bool => ! str_contains((string) $error['message'], 'ResizeObserver loop'));
 
