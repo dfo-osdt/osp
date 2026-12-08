@@ -74,12 +74,15 @@ test('a chief editor publishing a publication notifies its authors, managers and
         'user_id' => $regionGroupMember->id,
     ]);
 
-    $chiefEditor = User::factory()->withRoles([UserRole::CHIEF_EDITOR])->create();
+    $chiefEditor = User::factory()->withRoles([UserRole::CHIEF_EDITOR])->create([
+        'first_name' => 'Sammy',
+        'last_name' => "O'Connell",
+    ]);
 
     publishAs($chiefEditor, $publication, ['doi' => 'https://doi.org/10.60825/abc-123']);
 
-    Mail::assertQueued(PublicationPublishedMail::class, function (PublicationPublishedMail $mail) use ($publication, $chiefEditor, $authorUser, $authorWithoutAccount, $manager, $regionGroupMember): bool {
-        $mail->assertSeeInHtml($chiefEditor->full_name)
+    Mail::assertQueued(PublicationPublishedMail::class, function (PublicationPublishedMail $mail) use ($publication, $authorUser, $authorWithoutAccount, $manager, $regionGroupMember): bool {
+        $mail->assertSeeInHtml("Sammy O'Connell", false)
             ->assertSeeInHtml('https://doi.org/10.60825/abc-123');
 
         return $mail->publication->is($publication)
