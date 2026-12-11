@@ -109,7 +109,7 @@
     "copied": "Copié",
     "copy-to-clipboard": "Copier dans le presse-papier",
     "corresponding-author": "Auteur correspondant MPO",
-    "corresponding-author-desc": "L'auteur correspondant MPO est le contact principal pour ce manuscrit au sein du Portail Science Ouverte du MPO et du processus de révision par la gestion. Cette personne reçoit les notifications, gère le registre du manuscrit et communique avec la gestion du MPO concernant le manuscrit. L'auteur correspondant MPO peut être ou ne pas être la même personne que l'auteur correspondant indiqué sur la publication qui communique avec la revue.",
+    "corresponding-author-desc": "L'auteur correspondant MPO est le contact principal pour ce manuscrit au sein du Portail Science Ouverte du MPO et du processus de révision par la gestion. Cette personne reçoit les notifications, gère le registre de manuscrit et communique avec la gestion du MPO concernant le manuscrit. L'auteur correspondant MPO peut être ou ne pas être la même personne que l'auteur correspondant indiqué sur la publication qui communique avec la revue.",
     "corresponding-author-toggle": "Bascule s'il s'agit d'un auteur correspondant",
     "create": "Créer",
     "created": "Créé",
@@ -166,10 +166,10 @@
     "logout": "Se déconnecter",
     "manuscript": "Manuscrit",
     "manuscript-previous-version": "Ceci est une version précédente du manuscrit",
-    "manuscript-record": "Registre du manuscrit",
-    "manuscript-record-form": "Formulaire du registre des manuscrits",
+    "manuscript-record": "Registre de manuscrit",
+    "manuscript-record-form": "Formulaire de registre de manuscrit",
     "manuscript-type": "Type de manuscrit",
-    "manuscripts": "Registre de manuscrits",
+    "manuscripts": "Registre des manuscrits",
     "my-manuscripts": "Mon registre de manuscrits",
     "my-publications": "Mes publications",
     "my-reviews": "Mes revues de direction",
@@ -348,7 +348,7 @@
     "orcid-lists-affiliation": "ORCID indique {name}, qui n'est pas encore dans le portail : recherchez-la ci-dessous ou créez-la."
   },
   "create-manuscript-record-dialog": {
-    "create-text": "Une fois créé, vous serez redirigé vers le formulaire du registre des manuscrits. \nLe formulaire du registre des manuscrits sera marqué comme brouillon et ne sera visible que pour vous et les personnes que vous invitez en tant qu'observateurs. \nUne fois le formulaire rempli, vous pourrez le soumettre pour révision.",
+    "create-text": "Une fois créé, vous serez redirigé vers le formulaire de registre de manuscrit. \nLe formulaire de registre de manuscrit sera marqué comme brouillon et ne sera visible que pour vous et les personnes que vous invitez en tant qu'observateurs. \nUne fois le formulaire rempli, vous pourrez le soumettre pour révision.",
     "enter-the-title-of-your-manuscript": "Entrez le titre de votre manuscrit",
     "primary-pub-desc": "Document scientifique ou technique destiné à être publié dans une revue tierce, un numéro spécial, un chapitre de livre, des actes de livre ou de conférence",
     "secondary-pub-desc": "Document scientifique ou technique à publier dans une série scientifique du MPO",
@@ -362,7 +362,7 @@
     "step2": {
       "title": "Détails du manuscrit"
     },
-    "title": "Créer un nouveau formulaire du registre de manuscrit",
+    "title": "Créer un nouveau formulaire de registre de manuscrit",
     "what-is-the-working-title-of-your-manuscript": "Quel est le titre provisoire de votre manuscrit?",
     "preprint-pub-desc": "Document scientifique ou technique destiné à être diffusé via un serveur de prépublications, avant ou indépendamment d'une publication formelle avec comité de lecture dans une revue, un ouvrage ou les actes d'une conférence."
   },
@@ -385,7 +385,7 @@
     "publication-details": "Détails de publication",
     "published-on": "Publié le",
     "step1": {
-      "p1": "Cet assistant vous permet d'ajouter au portail des manuscrits publiés ; \nvous permettant de partager des publications passées ou d'ajouter des publications où le Formulaire du Registre des Manuscrits (FRM) a été fait par d'autres moyens. Les publications des séries du MPO ne peuvent pas être ajoutées ici : elles passent par un registre de manuscrit.",
+      "p1": "Cet assistant vous permet d'ajouter au portail des manuscrits publiés ; \nvous permettant de partager des publications passées ou d'ajouter des publications où le formulaire de registre de manuscrit (FRM) a été fait par d'autres moyens. Les publications des séries du MPO ne peuvent pas être ajoutées ici : elles passent par un registre de manuscrit.",
       "warning": "Si vous êtes ici pour faire réviser votre manuscrit par la gestion avant de le soumettre à une revue, ne continuez pas, créez plutôt un nouveau registre de manuscrit."
     },
     "title": "Créer une publication",
@@ -395,7 +395,7 @@
     "add-publication": "Ajouter une publication",
     "add-your-first-publication": "Ajoutez votre première publication",
     "awaiting-publication": "En attente de publication",
-    "create-your-first-manuscript-record": "Créez votre premier formulaire du registre des manuscrits",
+    "create-your-first-manuscript-record": "Créez votre premier formulaire de registre de manuscrit",
     "in-progress": "En cours",
     "guide-cards": {
       "manuscript-needs-review-title": "Besoin d'une révision par la gestion?",
@@ -553,7 +553,7 @@
     "title": "Lignes directrices sur la révision par la gestion"
   },
   "management-review-response": {
-    "subtitle": "Veuillez regarder et répondre aux préoccupations ou aux commentaires soulevés par la révision par la gestion. Si des modifications au manuscrit sont nécessaires, veuillez télécharger la copie révisée dans le formulaire avant de répondre. Notez que vous pouvez également apporter des modifications au formulaire du registre des manuscrits selon les besoins. Si vous n'êtes pas d'accord avec les préoccupations ou les commentaires soulevés, vous pouvez répondre et demander la poursuite de la révision par la gestion.",
+    "subtitle": "Veuillez regarder et répondre aux préoccupations ou aux commentaires soulevés par la révision par la gestion. Si des modifications au manuscrit sont nécessaires, veuillez télécharger la copie révisée dans le formulaire avant de répondre. Notez que vous pouvez également apporter des modifications au formulaire de registre de manuscrit selon les besoins. Si vous n'êtes pas d'accord avec les préoccupations ou les commentaires soulevés, vous pouvez répondre et demander la poursuite de la révision par la gestion.",
     "title": "Révision par la gestion – Réponse de l'auteur"
   },
   "management-review-step-list": {
@@ -593,7 +593,7 @@
     "accepted-title": "Accepté pour publication",
     "completed-details": "Le manuscrit est conforme à la Politique nationale sur les publications scientifiques de Pêches et Océans Canada et a été révisé par la gestion du MPO. À ce stade, vous pouvez maintenant soumettre le manuscrit à votre revue cible.",
     "completed-title": "Fin de la révision par la gestion",
-    "created-details": "À ce stade, seuls le demandeur et les auteurs peuvent voir et modifier le registre du manuscrit.",
+    "created-details": "À ce stade, seuls le demandeur et les auteurs peuvent voir et modifier le registre de manuscrit.",
     "go-to-the-publication": "Aller à la publication",
     "manuscript-record-created": "Registre de manuscrit créé",
     "manuscript-status-updated": "Statut du manuscrit mis à jour",
@@ -608,7 +608,7 @@
     "withdrawn-details": "Le manuscrit a été retiré par le demandeur pour la raison suivante: ",
     "submission-to-dfo-title": "Soumettre aux publications scientifiques",
     "submit-title": "Soumettre le manuscrit",
-    "submission-to-dfo-details": "Suite à votre soumission aux publications scientifiques, votre manuscrit sera marqué comme accepté dans le portail. Le document sera ensuite examiné par les publications scientifiques afin de vérifier la mise en forme et les métadonnées obligatoires avant sa soumission à la Bibliothèque du MPO.",
+    "submission-to-dfo-details": "Suite à votre soumission aux publications scientifiques, votre registre de manuscrit sera marqué comme complété et une publication acceptée sera créée dans le portail. Le document sera ensuite examiné par les publications scientifiques afin de vérifier la mise en forme et les métadonnées obligatoires avant sa soumission à la Bibliothèque du MPO. Le cas échéant, les publications scientifiques attribueront le DOI.",
     "publication-numbers-instruction": "Pour soumettre aux publications scientifiques, vous aurez besoin d'un numéro de catalogue. L'ISBN et le numéro de série sont facultatifs, à moins qu'ils ne vous soient fournis avec le numéro de catalogue. Pour obtenir ces numéros, veuillez remplir le formulaire de numéro de publication (",
     "send-form-to": "et l'envoyer à",
     "completed-preprint-details": "Le manuscrit s'aligne avec la politique nationale des publications scientifiques du MPO et a été examiné par la gestion du MPO. \nÀ ce stade, vous pouvez désormais soumettre le manuscrit à un serveur de prépublication.",
@@ -636,7 +636,7 @@
     "generating-pls-please-be-patient": "Génération de résumé... veuillez patienter",
     "lead-region-text": "Sélectionnez la région du MPO responsable de la révision par la gestion de ce manuscrit. \nSi plus d'une région est responsable, sélectionnez la région qui dirigera la révision.",
     "manuscript-saved-successfully": "Manuscrit enregistré avec succès",
-    "manuscript-submitted-successfully": "Le registre du manuscrit a été soumis avec succès.",
+    "manuscript-submitted-successfully": "Le registre de manuscrit a été soumis avec succès.",
     "manuscripts-working-title": "Titre provisoire du manuscrit",
     "not-authorized-text": "Vous n'êtes pas autorisé à consulter ce registre de manuscrit",
     "pls-already-generated-erase-it-to-generate-a-new-one": "Un résumé existe déjà- effacez-le pour en générer un nouveau",
@@ -655,7 +655,7 @@
     "relevant-title": "Pertinence par rapport aux programmes/initiatives/secteurs",
     "replace-manuscript": "Déposez le fichier ou cliquez pour télécharger une nouvelle version du manuscrit",
     "share-dialog-title": "Partagez ce manuscrit",
-    "sharing-confirm-delete-message": "Veuillez confirmer la suppression de l'accès de {userName} à cet enregistrement.",
+    "sharing-confirm-delete-message": "Veuillez confirmer la suppression de l'accès de {userName} à ce registre.",
     "sharing-confirm-delete-title": "Confirmer la suppression",
     "sharing-subtitle": "Partager ce manuscrit avec d'autres utilisateurs",
     "sharing-title": "Partage du registre",
@@ -698,7 +698,7 @@
     "create-manuscript": "Créer une entrée",
     "draft-manuscripts": "Formulaires brouillons",
     "draft-manuscripts-caption": "Formulaires en cours de rédaction",
-    "no-manuscript": "Aucun formulaire du registre des manuscrits n'existe ou n'est partagé avec vous",
+    "no-manuscript": "Aucun formulaire de registre de manuscrit n'existe ou n'est partagé avec vous",
     "submitted-manuscripts": "Formulaires soumis",
     "submitted-manuscripts-caption": "Formulaires soumis pour révision",
     "reviewed-between": "Révisé entre"
@@ -720,7 +720,7 @@
     "title": "Vous n'avez rien à réviser"
   },
   "no-manuscript-exists-div": {
-    "p1": "Besoin de publier une publication primaire ou secondaire ? \nVous êtes arrivé au bon endroit. \nCréez un dossier de manuscrit et lancez le processus de publication de votre manuscrit conformément à la politique nationale pour les publications scientifiques.",
+    "p1": "Besoin de publier une publication primaire ou secondaire ? \nVous êtes arrivé au bon endroit. \nCréez un registre de manuscrit et lancez le processus de publication de votre manuscrit conformément à la politique nationale pour les publications scientifiques.",
     "p2": "La politique nationale assure un traitement uniforme des publications scientifiques dans toutes les régions du MPO, la reconnaissance de l'impact scientifique du Ministère grâce à l'utilisation d'une affiliation standard et un suivi efficace de nos publications afin de mieux intégrer la science dans les processus ministériels."
   },
   "no-publication-exist-div": {
@@ -930,8 +930,8 @@
   "publication-page": {
     "attach-pub-details": "Veuillez télécharger la version la plus récente de votre publication au format PDF. \nLes fichiers de cette section sont soumis à la période d'embargo applicable et ne sont accessibles qu'aux utilisateurs autorisés, tels que les auteurs et les gestionnaires, jusqu'à l'expiration de l'embargo.",
     "attach-publication": "Travail publié",
-    "go-to-manuscript-record": "Aller au registre du manuscrit",
-    "view-manuscript-record": "Voir le registre du manuscrit",
+    "go-to-manuscript-record": "Aller au registre de manuscrit",
+    "view-manuscript-record": "Voir le registre de manuscrit",
     "mark-as-published": "Marquer comme publié",
     "publication-date-pending": "Date de publication en attente",
     "publication-status": "Statut de publication",
@@ -1000,7 +1000,7 @@
     "list-of-all-my-reviews": "Liste de toutes mes revues"
   },
   "reviewer-comments": {
-    "description": "Des commentaires sont requis, sauf si vous terminez l'examen de la direction sans l'envoyer à un autre gestionnaire. Les commentaires entrés ici doivent fournir des commentaires au réviseur ou auteur de gestion ultérieure. Vos commentaires seront visibles à toute personne ayant accès à ce dossier manuscrit.",
+    "description": "Des commentaires sont requis, sauf si vous terminez l'examen de la direction sans l'envoyer à un autre gestionnaire. Les commentaires entrés ici doivent fournir des commentaires au réviseur ou auteur de gestion ultérieure. Vos commentaires seront visibles à toute personne ayant accès à ce registre de manuscrit.",
     "title": "Commentaires du gestionnaire"
   },
   "shareable": {
@@ -1029,7 +1029,7 @@
     "confirm-planning-binder": "Classeur de planification",
     "planning-binder-tex": "Veuillez indiquer si cette publication sera ajoutée à la section des publications scientifiques du classeur de planification envoyé au SMA.",
     "planning-binder-responsibility": "Il est de la responsabilité de la région d'inclure la publication dans le classeur de planification.",
-    "cannot-flag-to-binder": "Cette publication ne peut pas être marquée pour le classeur de planification, car elle n'a pas été identifiée comme présentant un intérêt public potentiel dans le registre du manuscrit. Ce marquage sert uniquement à informer la haute direction. Si cette publication y est admissible, veuillez mettre à jour le registre du manuscrit avant de finaliser votre révision."
+    "cannot-flag-to-binder": "Cette publication ne peut pas être marquée pour le classeur de planification, car elle n'a pas été identifiée comme présentant un intérêt public potentiel dans le registre de manuscrit. Ce marquage sert uniquement à informer la haute direction. Si cette publication y est admissible, veuillez mettre à jour le registre de manuscrit avant de finaliser votre révision."
   },
   "submit-manuscript-dialog": {
     "step1": {
@@ -1120,8 +1120,8 @@
     "errataDescription": "Toute correction ou mise à jour d'un travail précédemment publié.",
     "jointCopyrightAgreement": "Accord conjoint sur les droits d'auteur",
     "jointCopyrightAgreementDescription": "L'accord concernant la propriété des droits d'auteur et les droits de distribution.",
-    "manuscriptRecordForm": "Formulaire d'enregistrement du manuscrit",
-    "manuscriptRecordFormDescription": "Un formulaire d'enregistrement manuscrit (MRF) signé du MPO rempli à l'extérieur du portail.",
+    "manuscriptRecordForm": "Formulaire de registre de manuscrit",
+    "manuscriptRecordFormDescription": "Un formulaire de registre de manuscrit (FRM) signé du MPO rempli à l'extérieur du portail.",
     "other": "Autre",
     "otherDescription": "Tout fichier supplémentaire lié à votre publication (veuillez préciser).",
     "preprint": "Prépublication/Soumis",
@@ -1174,7 +1174,7 @@
   "clone-manuscript-record-dialog": {
     "title": "Dupliquer le registre de manuscrit",
     "step1": {
-      "text": "Choisissez le type de registre de manuscrit à créer à partir de ce double. \nPar exemple, si votre dossier actuel est pour une prépublication, vous voudrez peut-être créer un nouvel enregistrement à publier dans un journal."
+      "text": "Choisissez le type de registre de manuscrit à créer à partir de ce double. \nPar exemple, si votre registre actuel est pour une prépublication, vous voudrez peut-être créer un nouveau registre à publier dans un journal."
     },
     "clone-text": "Veuillez confirmer que vous souhaitez dupliquer le registre de manuscrit intitulé « {title} ». Notez que tous les aspects du registre ne seront pas dupliqués. Le statut du registre sera défini comme brouillon et vous deviendrez le demandeur pour le registre dupliqué."
   },

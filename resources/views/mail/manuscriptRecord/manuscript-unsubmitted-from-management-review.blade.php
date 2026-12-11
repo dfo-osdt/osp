@@ -25,11 +25,11 @@ A Manuscript Management Review is no longer expected for this manuscript record.
 
 # Bonjour {{ $user->first_name }},
 
-Une soumission au registre du manuscrit a été retirée de la révision par la gestion par {{ $unsubmittedBy->full_name }} et remise à l'état de brouillon.
+Une soumission de registre de manuscrit a été retirée de la révision par la gestion par {{ $unsubmittedBy->full_name }} et remise à l'état de brouillon.
 
 **Raison du retrait de la soumission :**<br /> {{ $reason }}
 
-Une révision par la gestion du manuscrit n'est plus requise pour ce dossier de manuscrit. Si vous avez des questions, veuillez communiquer avec l'auteur.
+Une révision par la gestion du manuscrit n'est plus requise pour ce registre de manuscrit. Si vous avez des questions, veuillez communiquer avec l'auteur.
 
 <x-mail::panel>
 # Résumé du manuscrit

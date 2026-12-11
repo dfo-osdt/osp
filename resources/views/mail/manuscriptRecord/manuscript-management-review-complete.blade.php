@@ -54,7 +54,7 @@ Veuillez utiliser "Fisheries and Oceans Canada" comme affiliation de l'auteur af
 Une fois le manuscrit publié, veuillez vous assurer de mettre à jour cette entrée dans le Portail de science ouverte.
 @endif
 
-Si vous ne souhaitez plus publier ce manuscrit, veuillez mettre à jour le statut de l'enregistrement du manuscrit à "retiré".
+Si vous ne souhaitez plus publier ce manuscrit, veuillez mettre à jour le statut du registre de manuscrit à "retiré".
 
 <x-mail::button :url="config('app.frontend_url').'#/auth/login?email='.$manuscriptRecord->user->email.'&redirect=/manuscript/'.$manuscriptRecord->id.'/reviews'">
 Mettre à jour le statut du manuscrit

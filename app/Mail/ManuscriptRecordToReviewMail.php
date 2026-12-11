@@ -32,7 +32,7 @@ class ManuscriptRecordToReviewMail extends Mailable
      */
     public function build()
     {
-        $this->subject('Manuscript Record Submitted - Registre du manuscrit Soumis : '.TitleMarkup::toPlain($this->manuscriptRecord->title));
+        $this->subject('Manuscript Record Submitted - Registre de manuscrit soumis :'.TitleMarkup::toPlain($this->manuscriptRecord->title));
         $this->to($this->user->email, $this->user->full_name);
         $this->cc($this->manuscriptRecord->user->email, $this->manuscriptRecord->user->full_name);
 

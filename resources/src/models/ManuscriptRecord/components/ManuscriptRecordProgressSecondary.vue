@@ -197,9 +197,6 @@ function updateManuscriptandNotify(record: ManuscriptRecordResource) {
       :color="acceptedToJournalColor"
     >
       <p>
-        {{ $t('manuscript-progress-view.submission-to-dfo-details') }}
-      </p>
-      <p>
         {{ $t('manuscript-progress-view.publication-numbers-instruction') }}
         <a
           href="https://intranet.ent.dfo-mpo.ca/mpo/sites/dfo-mpo/files/publishing-form-formulaire-publication-eng_0.pdf"
@@ -212,6 +209,9 @@ function updateManuscriptandNotify(record: ManuscriptRecordResource) {
         >{{ $t('common.french') }}</a> )
         {{ $t('manuscript-progress-view.send-form-to') }}
         <a :href="`mailto:${publicationsEmail}`">{{ publicationsEmail }}</a>.
+      </p>
+      <p>
+        {{ $t('manuscript-progress-view.submission-to-dfo-details') }}
       </p>
       <q-banner dense rounded class="bg-blue-1 q-mb-md">
         <template #avatar>
