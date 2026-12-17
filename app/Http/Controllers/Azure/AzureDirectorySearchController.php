@@ -31,7 +31,7 @@ class AzureDirectorySearchController extends Controller
         $microsoftGraphService = App::make(MicrosoftGraphService::class);
 
         try {
-            $users = $microsoftGraphService->searchForUserByEmail($needle);
+            $users = $microsoftGraphService->searchUsers($needle);
         } catch (\Exception) {
             return response()->json([
                 'message' => __('An error occurred while searching for users in the directory.'),

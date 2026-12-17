@@ -1165,7 +1165,7 @@
     }
   },
   "azure-user-select": {
-    "search-hint": "Commencez à taper un courriel pour rechercher un utilisateur du MPO"
+    "search-hint": "Commencez à taper un nom ou un courriel pour rechercher un utilisateur du MPO"
   },
   "submitted-to-preprint-dialog": {
     "title": "Marquez comme publié sur un serveur de prépublication",

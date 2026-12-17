@@ -16,6 +16,8 @@ use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Facades\Vite;
 use Illuminate\Support\ServiceProvider;
+use Microsoft\Graph\GraphServiceClient;
+use Microsoft\Kiota\Authentication\Oauth\ClientCredentialContext;
 use SocialiteProviders\Azure\Provider;
 use SocialiteProviders\Manager\SocialiteWasCalled;
 use Spatie\Health\Checks\Checks\CacheCheck;
@@ -113,9 +115,12 @@ class AppServiceProvider extends ServiceProvider
         // Microsoft Graph Service
         if (config('osp.azure.enable_auth')) {
             $this->app->singleton(MicrosoftGraphService::class, fn ($app): MicrosoftGraphService => new MicrosoftGraphService(
-                config('services.azure.tenant'),
-                config('services.azure.client_id'),
-                config('services.azure.client_secret')
+                new GraphServiceClient(new ClientCredentialContext(
+                    config('services.azure.tenant'),
+                    config('services.azure.client_id'),
+                    config('services.azure.client_secret'),
+                )),
+                config('osp.allowed_registration_email_domains'),
             ));
         }
 
