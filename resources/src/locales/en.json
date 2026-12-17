@@ -1165,7 +1165,7 @@
     }
   },
   "azure-user-select": {
-    "search-hint": "Start typing an email to search for a DFO user"
+    "search-hint": "Start typing a name or email to search for a DFO user"
   },
   "submitted-to-preprint-dialog": {
     "title": "Mark as published to a preprint server",
